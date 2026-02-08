@@ -1,0 +1,4 @@
+2026-02-09 00:35:55,048 | INFO | main | main.py:5 | Inside main
+2026-02-09 00:43:28,200 | INFO | main | main.py:5 | Inside main
+2026-02-09 00:52:32,782 | INFO | main | main.py:5 | Inside main
+2026-02-09 00:52:32,782 | WARNING | main | main.py:6 | warning message
